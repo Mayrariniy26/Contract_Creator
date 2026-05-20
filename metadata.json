@@ -1,0 +1,6 @@
+{
+  "name": "ContractCraft Pro",
+  "description": "A premium Swiss Arbeitsvertrag / Employment Contract PDF generator and manager featuring live preview, default templates, history management, and print-ready layouts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
